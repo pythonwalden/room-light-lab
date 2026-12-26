@@ -1,4 +1,4 @@
-<a href="https://room.huangzhenyang.cn/"><img src="docs/room-light-lab.svg" width="100%" alt="Room Light Lab · 卧室光照实验室"></a>
+<a href="https://room.huangzhenyang.cn/"><img src="docs/room-light-lab-cover.webp" width="100%" alt="Room Light Lab · 卧室光照实验室：一间 8.7 m² 的北向卧室，四盏灯，96 种光照状态，2 个机位，192 张渲染图。"></a>
 
 <p align="center">
   <strong>一间 8.7 m² 的北向卧室，四盏灯，96 种光照组合。</strong><br>
@@ -16,23 +16,19 @@
 
 冬天晚上拉下卷帘，我常常只开屏幕挂灯。键盘看得清，转头看床边却很暗。于是我把自己的卧室搬进 Blender，试着让一盏向上照的落地灯把光反射到房间另一侧。
 
-| A　只开屏幕挂灯 | B　再开一盏落地灯 |
-| :--- | :--- |
-| [![夜晚，屏幕挂灯照亮书桌](web/frames/0-105.jpg)](https://room.huangzhenyang.cn/?v=0&s=84) | [![开落地灯后，天花和床面亮起](web/frames/0-106.jpg)](https://room.huangzhenyang.cn/?v=0&s=85) |
+<a href="https://room.huangzhenyang.cn/?v=0&amp;s=85&amp;a=84"><img src="docs/study-whole-room.webp" width="100%" alt="A/B 拖动对照：左半边 A 仅开屏幕挂灯，房间很暗；右半边 B 再开落地灯，天花板、床面与床下收纳盒被照亮。"></a>
 
 **[拖动分隔线看全屋变化 →](https://room.huangzhenyang.cn/?v=0&s=85&a=84)**　先看天花板，再看床面和床下收纳盒。
 
-### 换到桌前，长臂灯能补到哪里？
+## 换到桌前，长臂灯能补到哪里？
 
-| A　只开屏幕挂灯 | B　再开一盏长臂灯 |
-| :--- | :--- |
-| [![只开挂灯时的键盘与书写区](web/frames/1-105.jpg)](https://room.huangzhenyang.cn/?v=1&s=84) | [![开启长臂灯后的左侧书写区](web/frames/1-107.jpg)](https://room.huangzhenyang.cn/?v=1&s=86) |
+<a href="https://room.huangzhenyang.cn/?v=1&amp;s=86&amp;a=84"><img src="docs/study-desk.webp" width="100%" alt="A/B 拖动对照：左半边 A 仅开屏幕挂灯，桌面与左侧书写区偏暗；右半边 B 再开长臂灯，左侧书写区与桌面被照亮。"></a>
 
 **[对照左侧书写区 →](https://room.huangzhenyang.cn/?v=1&s=86&a=84)**　留意笔记本上的亮度和笔投下的阴影。
 
 ## 亲手试一组
 
-从下面任选一个场景。点「开启对照」锁定左侧画面，切换灯光或卷帘，再拖动分隔线。复制链接就能把两组条件一起分享出去。
+从下面任选一个场景，打开后已处于对照状态：左侧 A 是改动前的基准，右侧 B 是只改变一项后的结果。你可以继续切换灯光或卷帘、拖动分隔线；复制链接，就能把两组条件一起分享出去。
 
 | 想观察什么 | 保持不变 | 只改变一项 |
 | --- | --- | --- |
@@ -42,12 +38,14 @@
 
 ## 从 Blender 到浏览器
 
+<a href="https://room.huangzhenyang.cn/"><img src="docs/pipeline.webp" width="100%" alt="渲染流程：Blender Cycles 把四盏灯分别渲染为 32 位浮点 EXR；在线性空间合成 3 种天空、2 种卷帘与 16 种灯光组合，每个机位 96 个状态；两个机位共 192 张 1200×800 渲染图，最后在浏览器中拖动二维对照，或用 Three.js 旋转三维剖视。"></a>
+
 **光照对比**用 Blender Cycles 分别渲染每个光源的贡献，保存为浮点 EXR。脚本在线性空间合成，再统一做色彩变换。3 种天空 × 2 种卷帘状态 × 16 种灯光组合，两个机位共生成 **192 张 1200 × 800 渲染图**。
 
 **[三维剖视](https://room.huangzhenyang.cn/?v=2)** 用 Three.js 加载压缩网格，支持旋转、平移和缩放。为了看清家具布局，预览隐藏了部分墙体和天花，使用简化材质与固定展示光。完整场景见 [studio.blend](model/studio.blend)。
 
 > [!NOTE]
-> 这组实验适合比较相对亮暗。灯具输出和窗外光照采用估计值，缺少现场配光与逐时气象数据，不能从图片直接读出实际照度。
+> **这组实验适合比较相对亮暗，不是照度计。** 灯具输出和窗外光照采用估计值，缺少现场配光与逐时气象数据，不能从图片直接读出实际照度。
 
 <details>
 <summary><b>实验参数与场景编号</b></summary>
