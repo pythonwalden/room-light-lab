@@ -33,8 +33,8 @@
 | 想观察什么 | 只改变一项 |
 | --- | --- |
 | 北窗能引入多少自然光？<br><sub>晴天 · 四灯全关</sub> | [升起卷帘 ↗](https://room.huangzhenyang.cn/?v=0&s=0&a=16) |
-| 阴天时，房间深处有多暗？<br><sub>卷帘升起 · 四灯全关</sub> | [晴天切到阴天 ↗](https://room.huangzhenyang.cn/?v=0&s=32&a=0) |
-| 两盏灯都开了，主灯还有多大作用？<br><sub>夜间放下卷帘 · 挂灯和落地灯开启</sub> | [打开吸顶灯 ↗](https://room.huangzhenyang.cn/?v=0&s=93&a=85) |
+| 阴天时，房间深处有多暗？<br><sub>卷帘升起 · 四灯全关</sub> | [切到阴天 ↗](https://room.huangzhenyang.cn/?v=0&s=32&a=0) |
+| 两盏灯都开了，主灯还有多大作用？<br><sub>夜间放下卷帘 · 挂灯和落地灯开启</sub> | [打开主灯 ↗](https://room.huangzhenyang.cn/?v=0&s=93&a=85) |
 
 ## 从 Blender 到浏览器
 
