@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>卧室光照实验室 · Room Light Lab</title>
+<meta name="description" content="在同一间北向卧室里，切换四盏灯与自然光，拖动对照 96 组 Blender 光照模拟。">
+<meta property="og:image" content="https://room.huangzhenyang.cn/frames/0-106.jpg">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div><strong><img src="mark.svg" width="35" alt=""> Room Light Lab</strong>
+<nav><a href="#method">模拟说明</a><a href="https://github.com/pythonwalden/room-light-lab">GitHub ↗</a></nav></div></header>
+<main>
+<section class="title"><div><small>NORTH FACING &nbsp; / &nbsp; WINTER</small>
+<h1>卧室光照实验室</h1></div><div class="seg" id="views"><button>全屋</button><button>桌面</button><button>3D 模型</button></div></section>
+<div class="workspace">
+<div>
+<div class="stage" id="stage">
+<img id="live" alt="当前光照"><img id="ref" alt="基准光照" hidden>
+<div id="split" hidden><i>‹ ›</i></div>
+<input id="slide" type="range" aria-label="对照分隔线" value="45" hidden>
+<div id="badge"></div><div id="badgeB" hidden>B · 当前</div>
+<div id="model" hidden>正在加载三维模型…</div>
+<button id="full" aria-label="全屏" title="全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button>
+</div>
+<div class="tools"><button id="compare">⇆　开启对照</button><button id="share">复制链接</button><a download id="download">下载原图 ↓</a></div>
+<div id="note" aria-live="polite"></div>
+</div>
+<aside>
+<div id="panel">
+<div class="line"><b>环境</b><button id="reset">↺ 还原</button></div>
+<div id="sky" class="seg"><button>晴天</button><button>阴天</button><button>夜晚</button></div>
+<div id="blind" class="seg"><button>卷帘升起</button><button>卷帘放下</button></div>
+<div class="line"><b>室内灯光</b><button id="all"></button></div>
+<div id="lights"></div>
+</div>
+<div id="space" hidden><small>MODEL / 01</small><h2>北向卧室</h2><p>2.55 × 3.40 m　约 8.7 m²</p><p>拖动旋转，滚轮或双指缩放，右键拖动平移。为观察家具布局，预览隐藏了部分墙面和吊顶，使用固定展示光。</p><p>切回全屋或桌面查看光照模拟。</p><a href="studio.blend" download>下载 Blender 工程 ↓</a></div>
+</aside>
+</div>
+<section id="sheet"><div class="line"><h2>灯光组合</h2><span id="scope"></span></div><div id="gallery"></div></section>
+<section id="method"><small>METHOD &nbsp; / &nbsp; BLENDER CYCLES</small><h2>如何读这组光照图</h2>
+<p>以南通冬季的北向卧室为原型，固定相机与曝光。选择「开启对照」锁定左侧 A 图，再切换一盏灯，拖动分隔线观察桌面、墙角和床面的变化。灯具旁的数字为模拟光通量。</p>
+<p>晴天、阴天与夜晚采用 9000、3000、0 lx 的窗外漫射光假设，玻璃透光率设为 70%。显示器画面保持点亮，未模拟夜间街灯。四盏灯分别渲染后在线性空间叠加，两个机位共 192 张图。结果适合比较相对变化，实际照度需现场测量。</p>
+<a href="studio.blend" download>下载公开版 .blend ↓</a></section>
+<footer><a href="https://huangzhenyang.cn/">黄震阳 ↗</a> <small>ROOM LIGHT LAB　/　01</small></footer>
+</main><script type="module" src="app.js"></script></body></html>

@@ -1,0 +1,19 @@
+{
+  "name": "room-light-lab",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "keywords": [],
+  "author": "pythonwalden",
+  "license": "MIT",
+  "dependencies": {
+    "meshoptimizer": "^0.24.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
