@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Room Light Lab · 卧室光照实验室</title>
+  <desc id="desc">A bedroom in section, with a desk light and an uplighter illuminating the ceiling.</desc>
+  <defs>
+    <linearGradient id="ink" x2="1" y2=".15"><stop stop-color="#111e21"/><stop offset="1" stop-color="#243337"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#ffd390" stop-opacity=".72"/><stop offset="1" stop-color="#ffa346" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam" x2="0" y2="1"><stop stop-color="#ffda8f" stop-opacity=".08"/><stop offset="1" stop-color="#ffcb73" stop-opacity=".65"/></linearGradient>
+    <linearGradient id="desk" x2="0" y2="1"><stop stop-color="#b4f3eb" stop-opacity=".38"/><stop offset="1" stop-color="#69c5bb" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#abc8c3" opacity=".11"/></pattern>
+    <clipPath id="room"><path d="M643 52H1141V278H643z"/></clipPath>
+  </defs>
+  <rect width="1200" height="340" rx="22" fill="url(#ink)"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <g transform="translate(60 48)">
+      <rect width="39" height="39" rx="11" fill="#ffca72"/>
+      <path d="M7 29h26M10 25a10 10 0 0 1 20 0M20 6v5M6 12l4 4m24-4-4 4" fill="none" stroke="#21231f" stroke-width="2.8"/>
+    </g>
+    <text x="117" y="74" font-size="16" font-weight="bold" letter-spacing="3.5" fill="#ffcf85">BLENDER  /  THREE.JS</text>
+    <text x="55" y="167" fill="#fff9ec" font-size="71" font-weight="700" letter-spacing="-3">Room Light <tspan fill="#ffca72">Lab</tspan></text>
+    <text x="61" y="218" font-size="30" letter-spacing="5" font-family="Microsoft YaHei,PingFang SC,sans-serif" fill="#e7ece5">卧室光照实验室</text>
+    <path stroke="#485757" d="M61 251H552"/>
+    <text x="61" y="289" fill="#b7ccc9" font-weight="bold" font-size="17" letter-spacing="2">04 LIGHTS　 /　 96 SCENES　 /　 02 VIEWS</text>
+  </g>
+  <g clip-path="url(#room)">
+    <rect x="643" y="52" width="498" height="226" fill="url(#grid)"/>
+    <ellipse cx="901" cy="51" rx="205" ry="116" fill="url(#halo)"/>
+    <path d="M880 132 770 52H1032L922 132Z" fill="url(#beam)"/>
+    <path d="M730 149h64l47 58H683Z" fill="url(#desk)"/>
+    <ellipse cx="901" cy="130" rx="47" ry="26" fill="url(#halo)"/>
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M643 278V52H1141V278Z" stroke="#96aaa6" stroke-width="2"/>
+    <path d="M742 52H1060" stroke="#ffe1a5" stroke-width="3"/>
+    <g stroke="#b0d3d0" stroke-width="2.4">
+      <path d="M675 207H854V214H675ZM683 214V277M846 214V277M762 194V207M747 207H778"/>
+      <rect x="722" y="153" width="80" height="42" rx="3" fill="#263f44"/>
+      <path d="M683 205 667 173 701 147 710 156M692 206h-14M700 165l18-16"/>
+      <path d="M735 240h51v8h-51zM739 239l-6-34q-1-5 5-5h38q6 0 7 6l3 34Z" fill="#203339"/>
+      <path d="M760 249v20m-22 6 22-6 22 6"/>
+    </g>
+    <path d="M731 149h62M702 167l17-16" stroke="#cbfff2" stroke-width="4"/>
+    <g stroke="#ffda98" stroke-width="2.6">
+      <path d="M889 276h24m-12-1V146M880 132h42q-21 29-42 0Z" fill="#f5bf73"/>
+      <path d="M947 250v27m176-27v27m-185-35h193v10H938Zm187-1v-52h7v58M939 241v-11q0-8 9-8h176v19M1062 221q-4-9 8-11l42-4q11 0 10 15"/>
+      <path d="M948 222h94v23h-94z" fill="#785c3d"/>
+      <path d="M965 222v22m7-22v22"/>
+    </g>
+    <path d="M643 295v12m0-6h498m0-6v12" stroke="#79938e"/>
+    <path d="M641 278h503" stroke="#ebead5" stroke-width="3"/>
+  </g>
+  <rect x="847" y="288" width="91" height="24" rx="10" fill="#233236"/>
+  <text x="892" y="307" font-family="monospace" text-anchor="middle" font-size="17" fill="#ccdbd4">3.40 m</text>
+</svg>
