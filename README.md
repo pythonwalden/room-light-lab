@@ -1,4 +1,4 @@
-<a href="https://room.huangzhenyang.cn/"><img src="docs/room-light-lab-cover.webp" width="100%" alt="Room Light Lab · 卧室光照实验室：一间 8.7 m² 的北向卧室，四盏灯，96 种光照状态，2 个机位，192 张渲染图。"></a>
+<a href="https://room.huangzhenyang.cn/"><picture><source media="(max-width: 600px)" srcset="docs/room-light-lab-cover-mobile.webp"><img src="docs/room-light-lab-cover.webp" width="100%" alt="Room Light Lab · 卧室光照实验室：一间 8.7 m² 的北向卧室，四盏灯，96 种光照状态，2 个机位，192 张渲染图。"></picture></a>
 
 <p align="center">
   <strong>一间 8.7 m² 的北向卧室，四盏灯，96 种光照组合。</strong><br>
@@ -18,27 +18,27 @@
 
 <a href="https://room.huangzhenyang.cn/?v=0&amp;s=85&amp;a=84"><img src="docs/study-whole-room.webp" width="100%" alt="A/B 拖动对照：左半边 A 仅开屏幕挂灯，房间很暗；右半边 B 再开落地灯，天花板、床面与床下收纳盒被照亮。"></a>
 
-**[拖动分隔线看全屋变化 →](https://room.huangzhenyang.cn/?v=0&s=85&a=84)**　先看天花板，再看床面和床下收纳盒。
+**[拖动分隔线看全屋变化 →](https://room.huangzhenyang.cn/?v=0&s=85&a=84)**　左 A 仅开屏幕挂灯，右 B 再开落地灯。先看天花板，再看床面和床下收纳盒。
 
 ## 换到桌前，长臂灯能补到哪里？
 
 <a href="https://room.huangzhenyang.cn/?v=1&amp;s=86&amp;a=84"><img src="docs/study-desk.webp" width="100%" alt="A/B 拖动对照：左半边 A 仅开屏幕挂灯，桌面与左侧书写区偏暗；右半边 B 再开长臂灯，左侧书写区与桌面被照亮。"></a>
 
-**[对照左侧书写区 →](https://room.huangzhenyang.cn/?v=1&s=86&a=84)**　留意笔记本上的亮度和笔投下的阴影。
+**[对照左侧书写区 →](https://room.huangzhenyang.cn/?v=1&s=86&a=84)**　左 A 仅开屏幕挂灯，右 B 再开长臂灯。留意笔记本上的亮度和笔投下的阴影。
 
 ## 亲手试一组
 
 从下面任选一个场景，打开后已处于对照状态：左侧 A 是改动前的基准，右侧 B 是只改变一项后的结果。你可以继续切换灯光或卷帘、拖动分隔线；复制链接，就能把两组条件一起分享出去。
 
-| 想观察什么 | 保持不变 | 只改变一项 |
-| --- | --- | --- |
-| 北窗能引入多少自然光？ | 晴天，四灯全关 | [升起卷帘 ↗](https://room.huangzhenyang.cn/?v=0&s=0&a=16) |
-| 阴天时，房间深处有多暗？ | 卷帘升起，四灯全关 | [晴天切到阴天 ↗](https://room.huangzhenyang.cn/?v=0&s=32&a=0) |
-| 两盏灯都开了，主灯还有多大作用？ | 夜间放下卷帘，挂灯和落地灯开启 | [打开吸顶灯 ↗](https://room.huangzhenyang.cn/?v=0&s=93&a=85) |
+| 想观察什么 | 只改变一项 |
+| --- | --- |
+| 北窗能引入多少自然光？<br><sub>晴天 · 四灯全关</sub> | [升起卷帘 ↗](https://room.huangzhenyang.cn/?v=0&s=0&a=16) |
+| 阴天时，房间深处有多暗？<br><sub>卷帘升起 · 四灯全关</sub> | [晴天切到阴天 ↗](https://room.huangzhenyang.cn/?v=0&s=32&a=0) |
+| 两盏灯都开了，主灯还有多大作用？<br><sub>夜间放下卷帘 · 挂灯和落地灯开启</sub> | [打开吸顶灯 ↗](https://room.huangzhenyang.cn/?v=0&s=93&a=85) |
 
 ## 从 Blender 到浏览器
 
-<a href="https://room.huangzhenyang.cn/"><img src="docs/pipeline.webp" width="100%" alt="渲染流程：Blender Cycles 把四盏灯分别渲染为 32 位浮点 EXR；在线性空间合成 3 种天空、2 种卷帘与 16 种灯光组合，每个机位 96 个状态；两个机位共 192 张 1200×800 渲染图，最后在浏览器中拖动二维对照，或用 Three.js 旋转三维剖视。"></a>
+<a href="https://room.huangzhenyang.cn/"><picture><source media="(max-width: 600px)" srcset="docs/pipeline-mobile.webp"><img src="docs/pipeline.webp" width="100%" alt="渲染流程：Blender Cycles 把四盏灯分别渲染为 32 位浮点 EXR；在线性空间合成 3 种天空、2 种卷帘与 16 种灯光组合，每个机位 96 个状态；两个机位共 192 张 1200×800 渲染图，最后在浏览器中拖动二维对照，或用 Three.js 旋转三维剖视。"></picture></a>
 
 **光照对比**用 Blender Cycles 分别渲染每个光源的贡献，保存为浮点 EXR。脚本在线性空间合成，再统一做色彩变换。3 种天空 × 2 种卷帘状态 × 16 种灯光组合，两个机位共生成 **192 张 1200 × 800 渲染图**。
 
