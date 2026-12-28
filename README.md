@@ -1,8 +1,8 @@
-<a href="https://room.huangzhenyang.cn/"><picture><source media="(max-width: 600px)" srcset="docs/room-light-lab-cover-mobile.webp"><img src="docs/room-light-lab-cover.webp" width="100%" alt="Room Light Lab · 卧室光照实验室：一间 8.7 m² 的北向卧室，四盏灯，96 种光照状态，2 个机位，192 张渲染图。"></picture></a>
+<a href="https://room.huangzhenyang.cn/"><img src="docs/project-cover.png" width="100%" alt="卧室光照实验室 · Room Light Lab"></a>
 
 <p align="center">
-  <strong>同一间北向卧室，两个固定机位，每个机位可对比 96 种光照条件。</strong><br>
-  在 Blender 中分别渲染天光和四盏灯，再用 NumPy 合成不同的开灯组合。网页支持分屏对照，另提供 Three.js 模型查看器。
+  <strong>固定机位和室内布局，比较天光与四盏灯对同一间卧室的影响。</strong><br>
+  Blender 分层渲染各个光源，NumPy 将渲染结果合成为每个机位的 96 种光照方案。网页提供两个机位的分屏对照和 Three.js 模型查看器。
 </p>
 
 <p align="center">
