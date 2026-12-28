@@ -1,8 +1,8 @@
 <a href="https://room.huangzhenyang.cn/"><picture><source media="(max-width: 600px)" srcset="docs/room-light-lab-cover-mobile.webp"><img src="docs/room-light-lab-cover.webp" width="100%" alt="Room Light Lab · 卧室光照实验室：一间 8.7 m² 的北向卧室，四盏灯，96 种光照状态，2 个机位，192 张渲染图。"></picture></a>
 
 <p align="center">
-  <strong>一间 8.7 m² 的北向卧室，四盏灯，96 种光照组合。</strong><br>
-  固定机位和曝光，每次只改变一个条件，看看光落在了哪里。
+  <strong>同一间北向卧室，两个固定机位，每个机位可对比 96 种光照条件。</strong><br>
+  在 Blender 中分别渲染天光和四盏灯，再用 NumPy 合成不同的开灯组合。网页支持分屏对照，另提供 Three.js 模型查看器。
 </p>
 
 <p align="center">
