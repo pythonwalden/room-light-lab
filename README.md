@@ -39,15 +39,18 @@
 
 ## 洞洞板上的五支球拍
 
-[![五支球拍正面展示，从左到右分别为战戟 8000、77 Pro、亮剑 12L、波力魔塔和 100ZZ 藏青](docs/lineup.jpg)](docs/lineup.jpg)
+[![五支球拍正面展示，从左到右分别为战戟 8000、77 Pro、亮剑 12L、波力魔塔和 100ZZ 藏青](docs/lineup-small.jpg)](docs/lineup.jpg)
 
 从左到右依次为 **战戟 8000、天斧 77 Pro、亮剑 12L、波力魔塔、天斧 100ZZ 藏青**。上图是临时并排展示，房间里五支拍侧挂在洞洞板上。点击缩略图查看原图。
 
-| [![洞洞板](docs/rack.jpg)](docs/rack.jpg) | [![拍框叠层](docs/detail.jpg)](docs/detail.jpg) |
-| :--- | :--- |
-| 挂架与球筒 · 拍摄时隐藏办公椅 | 拍框轮廓与分段涂装 |
-| [![握把与中杆](docs/grips.jpg)](docs/grips.jpg) | [![线床与护钉](docs/strings.jpg)](docs/strings.jpg) |
-| 锥盖、中杆字样与螺旋手胶 | 线床与线孔护钉 |
+<p align="center">
+  <a href="docs/rack.jpg"><img width="49%" src="docs/rack-small.jpg" alt="球拍侧挂，拍摄时隐藏了椅子"></a>
+  <a href="docs/detail.jpg"><img width="49%" src="docs/detail-small.jpg" alt="分段涂装"></a><br>
+  <a href="docs/grips.jpg"><img width="49%" src="docs/grips-small.jpg" alt="中杆与螺旋手胶"></a>
+  <a href="docs/strings.jpg"><img width="49%" src="docs/strings-small.jpg" alt="线床与护钉"></a>
+</p>
+
+上排是洞洞板侧挂和拍框涂装，拍摄时隐藏了办公椅。下排展示锥盖、螺旋手胶、线床与护钉。
 
 [建模脚本](scripts/rackets.py)用参数曲线控制拍框的肩宽、弧度和截面，再计算拍线与轮廓的交点。五款统一使用 22 × 21 的示意线床。轮廓、手胶及配色为视觉近似，未按实物测绘。[拍摄脚本](scripts/photos.py)只改变渲染时的场景，不覆盖工程。
 
