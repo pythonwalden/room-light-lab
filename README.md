@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://room.huangzhenyang.cn/"><b>进入实验室 ↗</b></a>　·　
   <a href="https://room.huangzhenyang.cn/?v=2">旋转三维模型</a>　·　
+  <a href="#洞洞板上的五支球拍">球拍图集</a>　·　
   <a href="model/studio.blend">Blender 工程</a>　·　
   <a href="https://huangzhenyang.cn/room/">备用入口</a>
 </p>
@@ -35,6 +36,34 @@
 | 北窗能引入多少自然光？<br><sub>晴天 · 四灯全关</sub> | [升&#8288;起&#8288;卷&#8288;帘&nbsp;↗](https://room.huangzhenyang.cn/?v=0&s=0&a=16) |
 | 阴天时，房间深处有多暗？<br><sub>卷帘升起 · 四灯全关</sub> | [切&#8288;到&#8288;阴&#8288;天&nbsp;↗](https://room.huangzhenyang.cn/?v=0&s=32&a=0) |
 | 两盏灯都开了，主灯还有多大作用？<br><sub>夜间放下卷帘 · 挂灯和落地灯开启</sub> | [打&#8288;开&#8288;主&#8288;灯&nbsp;↗](https://room.huangzhenyang.cn/?v=0&s=93&a=85) |
+
+## 洞洞板上的五支球拍
+
+[![五支球拍正面展示，从左到右分别为战戟 8000、77 Pro、亮剑 12L、波力魔塔和 100ZZ 藏青](docs/lineup.jpg)](docs/lineup.jpg)
+
+从左到右依次为 **战戟 8000、天斧 77 Pro、亮剑 12L、波力魔塔、天斧 100ZZ 藏青**。上图是临时并排展示，房间里五支拍侧挂在洞洞板上。点击缩略图查看原图。
+
+| [![洞洞板](docs/rack.jpg)](docs/rack.jpg) | [![拍框叠层](docs/detail.jpg)](docs/detail.jpg) |
+| :--- | :--- |
+| 挂架与球筒 · 拍摄时隐藏办公椅 | 拍框轮廓与分段涂装 |
+| [![握把与中杆](docs/grips.jpg)](docs/grips.jpg) | [![线床与护钉](docs/strings.jpg)](docs/strings.jpg) |
+| 锥盖、中杆字样与螺旋手胶 | 线床与线孔护钉 |
+
+[建模脚本](scripts/rackets.py)用参数曲线控制拍框的肩宽、弧度和截面，再计算拍线与轮廓的交点。五款统一使用 22 × 21 的示意线床。轮廓、手胶及配色为视觉近似，未按实物测绘。[拍摄脚本](scripts/photos.py)只改变渲染时的场景，不覆盖工程。
+
+<details>
+<summary>重新生成球拍与照片</summary>
+
+在仓库根目录执行。第一行会重新生成五支球拍并保存公开模型，如已手动调整模型，请先另存副本，或仅执行第二行拍照。更新网页时，继续执行下方的光照合成和网格导出步骤。
+
+```sh
+blender -b model/studio.blend --python-exit-code 1 -P scripts/rackets.py
+blender -b model/studio.blend --python-exit-code 1 -P scripts/photos.py
+```
+
+[战戟配色参考](https://www.shopnings.com/pub/media/descriptions/2025fallwinter.pdf#page=45) · [77 Pro](https://www.yonex.com/products/astrox-77-pro) · [亮剑 12L](https://cacheapp.aiyuke.com/content/news/nb704b75a842.htm) · [魔塔](https://www.badmintoncn.com/cbo_eq/view.php?eid=23427) · [100ZZ](https://yonex.ba/wp-content/uploads/2025/03/Yonex-Badminton-Katalog-2025-A5-Web_updated.pdf#page=18)
+
+</details>
 
 ## 从 Blender 到浏览器
 

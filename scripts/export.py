@@ -19,6 +19,14 @@ for o in s.objects:
     a=a@mat[:3,:3].T+mat[:3,3]
     t=np.empty((len(m.loop_triangles),3),np.int32)
     m.loop_triangles.foreach_get('vertices',t.ravel())
+    # Split shared vertices along paint boundaries for the web viewer.
+    colors=None
+    if len(m.materials)>1 and any(c.name.startswith('RKT ') for c in o.users_collection):
+        pairs=np.column_stack((t.ravel(),np.repeat([f.material_index for f in m.loop_triangles],3)))
+        unique, remap=np.unique(pairs,axis=0,return_inverse=True)
+        a=a[unique[:,0]]
+        t=remap.reshape(-1,3)
+        colors=np.array([ma.diffuse_color[:3] for ma in m.materials])[unique[:,1]]
     obj.to_mesh_clear()
     if not len(t):continue
     if a[:,2].min()>2.48:continue
@@ -27,7 +35,10 @@ for o in s.objects:
     if o.name=='主屏':col=[.13,.42,.66]
     if '地板' in o.name:col=[.38,.22,.13]
     xyz.append(np.round(a*8000).astype('<i2'))
-    rgb.append(np.tile(np.round(255*np.clip(col,0,1)**.5).astype('u1'),(len(a),1)))
+    if colors is not None:
+        rgb.append(np.round(255*np.clip(colors,0,1)**.5).astype('u1'))
+    else:
+        rgb.append(np.tile(np.round(255*np.clip(col,0,1)**.5).astype('u1'),(len(a),1)))
     idx.append(t+n);n+=len(a)
 with open('web/room.bin','wb') as f:
     f.write(struct.pack('<I',n))
